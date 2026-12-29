@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>TurboAgent</string>
+<key>CFBundleIdentifier</key><string>local.airterm.Snow.TurboAgent</string>
+<key>CFBundleIconFile</key><string>TurboAgent.icns</string>
+<key>CFBundleName</key><string>TurboAgent</string>
+<key>CFBundleDisplayName</key><string>TurboAgent</string>
+<key>CFBundleDevelopmentRegion</key><string>ru</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.3.0</string>
+<key>CFBundleVersion</key><string>10</string>
+<key>LSMinimumSystemVersion</key><string>10.6</string>
+</dict></plist>

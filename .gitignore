@@ -1,0 +1,11 @@
+/build/
+/turboagent
+*.o
+.DS_Store
+*.dmg
+*.app/
+__pycache__/
+.env
+.env.*
+.turboagent-memory.md
+.turboagent/
